@@ -1,0 +1,168 @@
+{
+  "name": "A F M Mohimenul Joaa",
+  "place": "TU Dresden / ScaDS.AI · Dresden, Germany",
+  "officialEmail": "a_f_m_mohimenul.joaa@mailbox.tu-dresden.de",
+  "email": "mohimenul.joaa@gmail.com",
+  "links": [
+    {
+      "label": "Scholar",
+      "url": "https://scholar.google.com/citations?user=dyGLhWAAAAAJ&hl=en"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/afmjoaa"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/afmjoaa/"
+    },
+    {
+      "label": "Blog",
+      "url": "https://afmjoaa.medium.com/"
+    }
+  ],
+  "cvs": [
+    {
+      "label": "Academic CV",
+      "file": "cv/Joaa_CV_Academic.pdf"
+    },
+    {
+      "label": "Industry CV",
+      "file": "cv/Joaa_CV_Industry.pdf"
+    }
+  ],
+  "opsfly": "https://opsfly.net/",
+  "kgnode": {
+    "replay": "https://kgnode.web.app/replay/",
+    "paper": "https://openreview.net/pdf?id=cyATqPRbum"
+  },
+  "teaching": [
+    "Supervising 8 M.Sc. students at TU Dresden",
+    "Teaching Assistant, Behind the Secrets of LLMs, TU Dresden",
+    "Flutter Instructor, Interactive Cares (2023–2024)"
+  ],
+  "more": [
+    {
+      "name": "TBoard",
+      "text": "Bangla-to-English transliteration keyboard with spelling correction.",
+      "links": []
+    },
+    {
+      "name": "Curious Learner",
+      "text": "Neuro-symbolic chatbot that executes functions from natural language.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://dl.acm.org/doi/10.1145/3652037.3663942"
+        }
+      ]
+    },
+    {
+      "name": "GODB",
+      "text": "Distributed graph object database with transactions and deadlock avoidance.",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://drive.google.com/file/d/1q99hiLog_6_OqcATi9ONLWN-jTvRpQSE/view"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/afmjoaa/GODB"
+        }
+      ]
+    },
+    {
+      "name": "Named Entity Recognition",
+      "text": "Comparison of recurrent and transformer models for NER.",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/afmjoaa/named-entity-recognition"
+        }
+      ]
+    },
+    {
+      "name": "Street Stat",
+      "text": "Road-safety app that detects potholes from phone sensors.",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://www.youtube.com/watch?v=58wcecB_9TA"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Roger-s-project/rogers-app"
+        }
+      ]
+    },
+    {
+      "name": "EMed",
+      "text": "Patient identification and online medical report delivery.",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://www.youtube.com/watch?v=ZOIz2tbo_V8"
+        }
+      ]
+    },
+    {
+      "name": "Dume",
+      "text": "App connecting students with home tutors.",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://www.youtube.com/@xumeinc1397"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/afmjoaa/Dume-Android"
+        }
+      ]
+    },
+    {
+      "name": "InfAI website",
+      "text": "Customisable company website built with Laravel.",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://infai.xyz/"
+        }
+      ]
+    },
+    {
+      "name": "Weather app",
+      "text": "Clean-architecture Flutter app for Android, iOS and web.",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/afmjoaa/weather"
+        }
+      ]
+    }
+  ],
+  "title": "Answers you can check.",
+  "lede": "I build AI agents that show their evidence.",
+  "role": "Doctoral researcher and AI systems architect",
+  "datasets": [
+    [
+      "QALD-10",
+      "Wikidata",
+      "People, places, works and events"
+    ],
+    [
+      "DBLP-QuAD",
+      "DBLP",
+      "Computer science papers, authors and venues"
+    ],
+    [
+      "CWQ",
+      "Freebase",
+      "Complex questions that chain two or more facts"
+    ],
+    [
+      "WebQSP",
+      "Freebase",
+      "Short, web-search style questions"
+    ]
+  ]
+}

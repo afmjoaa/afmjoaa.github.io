@@ -1,8 +1,5 @@
-### Repository for afmjoaa.github.io portfolio
+### afmjoaa.github.io
 
-Initial template design is taken from https://github.com/soumyajit4419/Portfolio
-
-To deploy the React app run the following command.
-
-1. ``npm run deploy``
-2. Go to settings -> pages -> build and deployment -> choose ``gh-pages`` as root branch
+- `npm run dev` for local development, `npm run deploy` to publish to `gh-pages`.
+- Content lives in `src/data/`: `cv.json` mirrors the CV, `site.json` holds website-only text.
+- CV PDFs in `public/cv/` must be the `--public` builds (no phone, address or referee contacts).

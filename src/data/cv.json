@@ -1,0 +1,238 @@
+{
+  "experience": [
+    {
+      "from": "04/2025",
+      "to": "Present",
+      "org": "TU Dresden, ScaDS.AI Dresden",
+      "url": "https://scads.ai/",
+      "role": "NHR Fellow & Doctoral Candidate",
+      "bullets": [
+        {
+          "text": "Designed KGNode: training-free, KG-agnostic grounding so LLM agents cite sources for every answer."
+        },
+        {
+          "text": "Research constraint-aware multi-agent orchestration with explainable decisions on NHR GPU clusters."
+        },
+        {
+          "text": "Lead <strong>8 M.Sc. students</strong>; TA for <em>Behind the Secrets of LLMs</em>."
+        }
+      ],
+      "tags": [
+        "Agents",
+        "LangGraph",
+        "DSPy",
+        "RAG",
+        "Knowledge Graphs",
+        "HPC"
+      ],
+      "location": "Dresden, Germany"
+    },
+    {
+      "from": "08/2023",
+      "to": "11/2024",
+      "org": "Code Intel",
+      "url": "https://codeintel.com/",
+      "role": "Senior Software Engineer",
+      "bullets": [
+        {
+          "text": "Led architecture of an LLM-powered lead-qualification chatbot for US mortgage clients."
+        },
+        {
+          "text": "Delivered production ASP.NET Core / Kentico platforms deployed on Azure."
+        }
+      ],
+      "tags": [
+        "C#",
+        "ASP.NET Core",
+        "Azure",
+        "LLM",
+        "NLP"
+      ],
+      "location": "Dhaka, Bangladesh"
+    },
+    {
+      "from": "03/2020",
+      "to": "07/2023",
+      "org": "bKash",
+      "url": "https://www.bkash.com/",
+      "role": "Software & Solution Engineer",
+      "bullets": [
+        {
+          "text": "Built core features for Bangladesh’s largest fintech (<strong>70M+ users</strong>): auto payment, PIN reset, loyalty, savings."
+        },
+        {
+          "text": "Designed a server-driven UI framework (JSON Schema) that ships features without app-store releases."
+        },
+        {
+          "text": "Advanced Research Team: OCR and document-verification models for <span class=\"nw\">e-KYC</span> on AWS."
+        }
+      ],
+      "tags": [
+        "Spring Boot",
+        "Microservices",
+        "gRPC",
+        "Flutter",
+        "PyTorch",
+        "AWS"
+      ],
+      "location": "Dhaka, Bangladesh"
+    },
+    {
+      "from": "01/2020",
+      "to": "03/2025",
+      "org": "Earlier Roles",
+      "url": null,
+      "role": "Research & Teaching",
+      "bullets": [
+        {
+          "text": "NLP Research Assistant, BRAC University, <span class=\"nw\">11/2024–03/2025</span>"
+        },
+        {
+          "text": "Flutter Instructor, Interactive Cares, <span class=\"nw\">12/2023–06/2024</span>"
+        },
+        {
+          "text": "Research Intern (medical devices), MIST, <span class=\"nw\">01/2020–03/2020</span>"
+        }
+      ],
+      "tags": [],
+      "location": "Dhaka, Bangladesh"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Opsfly",
+      "tagline": "Your AI business manager",
+      "url": "https://opsfly.net/",
+      "dates": "2025 – Present",
+      "subtitle": "Own venture, Co-founder & AI Architect",
+      "bullets": [
+        {
+          "text": "I am building Mira, an AI agent that answers customers on Messenger, Instagram, WhatsApp and web chat, takes orders around the clock, books couriers and collects bKash payments."
+        },
+        {
+          "text": "Mira connects to Shopify, WooCommerce and Google Sheets, with owner-set guardrails, sandbox testing and human handoff for complaints and refunds."
+        }
+      ],
+      "stack": [
+        "LangGraph",
+        "Agents",
+        "FastAPI",
+        "Kubernetes"
+      ]
+    },
+    {
+      "name": "KGNode",
+      "tagline": "Knowledge-graph-grounded QA for AI agents",
+      "url": "https://kgnode.web.app/replay/",
+      "dates": "2025 – Present",
+      "subtitle": "Doctoral research, TU Dresden / ScaDS.AI",
+      "bullets": [
+        {
+          "text": "It is a training-free, knowledge-graph-agnostic retrieval and reasoning layer that plugs into any LLM agent and returns citable evidence paths."
+        },
+        {
+          "text": "Answers <strong>69 to 86%</strong> of questions correctly on four KGQA datasets (<span class=\"nw\">Qwen3.8-27B</span>, topic entities given)."
+        }
+      ],
+      "stack": [
+        "Agents",
+        "Knowledge Graphs",
+        "GraphRAG",
+        "Explainable AI",
+        "PyTorch",
+        "Python"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "date": "2026",
+      "title": "KGNode: Training-free Knowledge-Graph-Grounded Question Answering for LLM Agents",
+      "url": "https://openreview.net/pdf?id=cyATqPRbum",
+      "venue": "Under review, committed to NAACL (ACL Rolling Review)"
+    },
+    {
+      "date": "2024",
+      "title": "Curious Learner: A Neuro-Symbolic Approach for Function Execution via Natural Language",
+      "url": "https://dl.acm.org/doi/10.1145/3652037.3663942",
+      "venue": "ACM PETRA 2024",
+      "authors": [
+        "A. F. M. Mohimenul Joaa",
+        "Prattoy Majumder",
+        "Farig Sadeque"
+      ]
+    },
+    {
+      "date": "2024",
+      "title": "Transliterating Bangla to English: a rule-based phonetic approach and a suggestion system",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11022532",
+      "venue": "IEEE ICCIT 2024",
+      "authors": [
+        "Prattoy Majumder",
+        "A. F. M. Mohimenul Joaa",
+        "Ashabori Kanti Disha",
+        "Naywaz Sharif Shubha",
+        "Afsana Ferdous Asha",
+        "Farig Sadeque"
+      ]
+    },
+    {
+      "date": "2023",
+      "title": "Siamese-Transformer Network for Offline Handwritten Signature Verification using Few-shot",
+      "url": "https://ieeexplore.ieee.org/abstract/document/10441035",
+      "venue": "IEEE ICCIT 2023",
+      "authors": [
+        "Prattoy Majumder",
+        "A. F. M. Mohimenul Joaa",
+        "Ehsanur Rahman Rhythm",
+        "Md Humaion Kabir Mehedi",
+        "Annajiat Alim Rasel"
+      ]
+    },
+    {
+      "date": "2018",
+      "title": "Development of Low Cost Central Monitoring Platform by Modeling and Simulation for Patients Care in Low Middle Income Countries",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-10-9035-6_136",
+      "venue": "IFMBE, World Congress on Medical Physics & Biomedical Eng. 2018",
+      "authors": [
+        "Md. Ashrafuzzaman",
+        "Md. Sakib Abrar Hossain",
+        "A. F. M. Mohimenul Joaa",
+        "Md. Tareq Aziz"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "date": "2025",
+      "text": "<strong>NHR Graduate Fellowship</strong>, NHR Alliance (HPC)"
+    },
+    {
+      "date": "2025",
+      "text": "Participant, Hugging Face MCP 1st Birthday Hackathon"
+    }
+  ],
+  "education": [
+    {
+      "dates": "2025 – Present",
+      "degree": "Ph.D.",
+      "field": "Computer Science",
+      "institution": "TU Dresden",
+      "note": "part-time"
+    },
+    {
+      "dates": "2022 – 2023",
+      "degree": "M.Sc.",
+      "field": "CSE (NLP)",
+      "institution": "BRAC University",
+      "note": "CGPA 4.00/4.00"
+    },
+    {
+      "dates": "2016 – 2019",
+      "degree": "B.Sc.",
+      "field": "Biomedical Eng.",
+      "institution": "MIST, Dhaka",
+      "note": "Dean’s List"
+    }
+  ]
+}

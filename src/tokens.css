@@ -1,0 +1,14 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-sm: 0.875rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-title: clamp(1.25rem, 0.75vw + 1rem, 1.625rem);
+  --text-section: clamp(2.25rem, 3vw + 1rem, 3.75rem); --text-display: clamp(3.25rem, 7vw + 0.5rem, 7rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1200px; --gutter: 64px; --measure: 62ch; --number-col: 5.5rem; --margin-col: 15rem; --bar: 3.5rem;
+  --color-paper: oklch(99% 0 0); --color-paper-2: oklch(96% 0 0); --color-paper-3: oklch(93% 0 0);
+  --color-ink: oklch(21% 0.004 260); --color-ink-2: oklch(36% 0.004 260); --color-muted: oklch(48% 0.004 260); --color-rule: oklch(88% 0.003 260);
+  --color-accent: var(--color-ink); --color-accent-ink: var(--color-paper); --color-focus: var(--color-ink);
+  --font-display: "Literata Variable", ui-serif, Georgia, serif; --font-body: "Literata Variable", ui-serif, Georgia, serif;
+  --radius-card: 4px; --rule-hair: 1px; --z-sticky-nav: 300;
+}
+@media (max-width: 60rem) { :root { --gutter: 24px; --number-col: 3.25rem; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --number-col: 2.5rem; } }
