@@ -7,7 +7,7 @@ export const CHAPTERS = [
   { id: "research", title: "Research", gist: "How an agent can prove its answer" },
   { id: "publications", title: "Publications", gist: "Five papers, 2018 to 2026" },
   { id: "systems", title: "Systems", gist: "The product I am building" },
-  { id: "practice", title: "Practice", gist: "Fintech, consulting and the lab" },
+  { id: "practice", title: "Experience", gist: "Fintech, consulting and the lab" },
   { id: "record", title: "Teaching and record", gist: "Students, awards and degrees" },
   { id: "appendix", title: "Appendix", gist: "What came before" },
 ];

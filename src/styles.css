@@ -99,7 +99,7 @@ th, td { text-align: left; vertical-align: top; padding: var(--space-xs) var(--s
 .row, .inline-links { display: flex; flex-wrap: wrap; column-gap: var(--space-lg); }
 .nw { white-space: nowrap; }
 /* every text link is at least 44px tall to tap, without moving the underline */
-.row a, .inline-links a, .note a, .proof a, .bar a, footer p > a { display: inline-flex; align-items: center; min-height: 2.75rem; min-width: 2.75rem; }
+.row a, .inline-links a, .note a, .proof a, .bar a { display: inline-flex; align-items: center; min-height: 2.75rem; min-width: 2.75rem; }
 .note a, .proof a { display: flex; }
 .shelf p { margin: 0; }
 
@@ -110,10 +110,19 @@ th, td { text-align: left; vertical-align: top; padding: var(--space-xs) var(--s
 .papers p { margin: 0; font-size: var(--text-sm); }
 .papers .num { color: var(--color-muted); font-variant-numeric: tabular-nums; }
 
-/* colophon */
-footer { margin-top: var(--space-3xl); border-top: 3px solid var(--color-ink); padding-block: var(--space-2xl) var(--space-xl); }
-footer h2 { font-size: var(--text-section); margin-bottom: var(--space-lg); }
-footer .inline-links { margin-bottom: var(--space-2xl); }
+/* colophon: the back page, on the same grid and rules as the chapters */
+footer { margin-top: var(--space-3xl); border-top: 3px solid var(--color-ink); padding-block: var(--space-2xl) var(--space-lg); }
+.back { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: var(--space-xl); align-items: start; }
+footer h2 { font-size: var(--text-section); line-height: 1; margin-bottom: var(--space-md); }
+.back p { font-size: var(--text-lg); color: var(--color-ink-2); max-width: 30ch; text-wrap: balance; }
+.back dl { margin: 0; }
+.back dl > div { display: grid; grid-template-columns: 8rem minmax(0, 1fr); align-items: center; min-height: 4.5rem; border-top: var(--rule-hair) solid var(--color-rule); }
+.back dl > div:last-child { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.back dt { font-size: var(--text-sm); color: var(--color-muted); }
+.back dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.back dd a { display: inline-flex; flex-wrap: wrap; align-items: center; min-height: 2.75rem; }
+.imprint { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm); margin: var(--space-2xl) 0 0; font-size: var(--text-sm); color: var(--color-muted); }
+.imprint a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 
 @media (max-width: 60rem) {
   .cover .container, .contents li a > span { grid-template-columns: minmax(0, 1fr); }
@@ -149,3 +158,6 @@ footer .inline-links { margin-bottom: var(--space-2xl); }
   td:first-child { white-space: nowrap; }
   th, td { padding-right: var(--space-sm); }
 }
+
+@media (max-width: 60rem) { .back { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 40rem) { .back dl > div { grid-template-columns: minmax(0, 1fr); padding-block: var(--space-sm); } }

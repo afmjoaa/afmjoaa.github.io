@@ -50,14 +50,23 @@ export const Contents = ({ allOpen, onToggleAll }) => (
   </section>
 );
 
+const Mail = ({ to }) => <a href={`mailto:${to}`}>{to.split("@")[0]}<wbr /><span className="nw">@{to.split("@")[1]}</span></a>;
+
 export const Colophon = () => (
   <footer id="contact">
     <div className="container">
-      <h2>Write to me.</h2>
-      <p><a href={`mailto:${site.officialEmail}`}>{site.officialEmail}</a></p>
-      <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
-      <p className="inline-links">{site.links.map((l) => <Link key={l.url} url={l.url}>{l.label}</Link>)}</p>
-      <p>Set in Literata. © {new Date().getFullYear()} {site.name}</p>
+      <div className="back">
+        <div>
+          <h2>Write to me.</h2>
+          <p>About research, a role, or bringing your shop onto Opsfly.</p>
+        </div>
+        <dl>
+          <div><dt>University</dt><dd><Mail to={site.officialEmail} /></dd></div>
+          <div><dt>Personal</dt><dd><Mail to={site.email} /></dd></div>
+          <div><dt>Elsewhere</dt><dd className="inline-links">{site.links.map((l) => <Link key={l.url} url={l.url}>{l.label}</Link>)}</dd></div>
+        </dl>
+      </div>
+      <p className="imprint"><span>© {new Date().getFullYear()} {site.name}</span><a href="#top">Back to top</a></p>
     </div>
   </footer>
 );
